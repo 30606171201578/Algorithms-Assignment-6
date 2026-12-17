@@ -1,0 +1,6 @@
+case_id,board,description
+easy,"1 2 3 4 0 6 7 5 8",Two moves from goal
+medium,"1 2 3 5 0 6 4 7 8",Sample board
+harder,"1 3 6 5 0 2 4 7 8",Solvable sample
+solved,"1 2 3 4 5 6 7 8 0",Already solved
+unsolvable,"1 2 3 4 5 6 8 7 0",Odd inversion count

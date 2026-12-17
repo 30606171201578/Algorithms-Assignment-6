@@ -1,0 +1,6 @@
+case_id,solvable,solution_moves,expanded_states,generated_states,elapsed_seconds,description
+easy,True,2,2,7,0.000049,Two moves from goal
+medium,True,4,4,10,0.000035,Sample board
+harder,True,8,12,24,0.000064,Solvable sample
+solved,True,0,0,1,0.000007,Already solved
+unsolvable,False,,0,0,0.000004,Odd inversion count

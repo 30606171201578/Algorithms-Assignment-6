@@ -1,0 +1,10 @@
+test_easy_two_moves (test_solver.SolverTests.test_easy_two_moves) ... ok
+test_goal (test_solver.SolverTests.test_goal) ... ok
+test_goal_heuristic (test_solver.SolverTests.test_goal_heuristic) ... ok
+test_invalid (test_solver.SolverTests.test_invalid) ... ok
+test_unsolvable (test_solver.SolverTests.test_unsolvable) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.000s
+
+OK

@@ -1,0 +1,25 @@
+Initial board:
+1 2 3
+4 _ 6
+7 5 8
+
+Solution moves: Down -> Right
+Minimum number of moves: 2
+
+Step 0:
+1 2 3
+4 _ 6
+7 5 8
+
+Step 1:
+1 2 3
+4 5 6
+7 _ 8
+
+Step 2:
+1 2 3
+4 5 6
+7 8 _
+
+Expanded states: 2
+Generated states: 7
